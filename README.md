@@ -1,8 +1,8 @@
 <p align="center">
-    <img align="center" alt="banner" src="https://cdn.dribbble.com/userupload/46829186/file/30d4ca04bde328fd2e0bfaef4564a3ed.png?resize=2048x1184&vertical=center" />
+        <img align="center" alt="Shubhajeet Pradhan — Open-Source, Web, and Python developer and gamer" src="assets/profile-banner.svg" />
 </p>
     
-Hi. I am [Shubhajeet Pradhan](https://shubhajeetpradhan.netlify.app), IT student at [ABV-Indian Institute of Information Technology and Management, Gwalior]([https://www.tuni.fi/en](https://www.iiitm.ac.in/index.php/en/)) and tech enthusiast from
+Hi. I am [Shubhajeet Pradhan](https://shubhajeetpradhan.tech), IT student at [ABV-Indian Institute of Information Technology and Management, Gwalior]([https://www.tuni.fi/en](https://www.iiitm.ac.in/index.php/en/)) and tech enthusiast from
 [India](https://en.wikipedia.org/wiki/India). I've secured **AIR 269** in [GATE-CSE'24](https://gate.iitk.ac.in). I'm a SDE-1 at [Mindtickle](https://www.mindtickle.com/). <br/>I am most interested in Python development, UI/UX and Cloud infrastructure development and everything around it. Get in touch with me using the links below.
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat&color=FF3864)](https://www.linkedin.com/in/shubhajeet-pradhan-b7747a156/)
@@ -25,8 +25,6 @@ Hi. I am [Shubhajeet Pradhan](https://shubhajeetpradhan.netlify.app), IT student
 <hr>
 
 <div align="center">
-  
-![Github account info](https://metrics.lecoq.io/shubhajeet1207?template=classic&config.timezone=India)
 
 <details><summary>More statistics</summary>
 
