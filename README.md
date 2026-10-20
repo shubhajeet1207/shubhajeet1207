@@ -1,5 +1,5 @@
 <p align="center">
-        <img align="center" alt="Shubhajeet Pradhan — Open-Source, Web, and Python developer and gamer" src="assets/profile-banner.svg" />
+    <img align="center" alt="Shubhajeet Pradhan — Open-Source, Web, and Python developer and gamer" src="assets/profile-banner.svg" />
 </p>
     
 Hi. I am [Shubhajeet Pradhan](https://shubhajeetpradhan.tech), IT student at [ABV-Indian Institute of Information Technology and Management, Gwalior]([https://www.tuni.fi/en](https://www.iiitm.ac.in/index.php/en/)) and tech enthusiast from

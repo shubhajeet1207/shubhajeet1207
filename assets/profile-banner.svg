@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Shubhajeet — Open-Source, Web, and Python developer and gamer</title>
+  <desc id="desc">A playful retro desktop banner in orange, cream, coral, lavender, and ink, with the text from the original profile banner.</desc>
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffad5c"/><stop offset="1" stop-color="#f98a3d"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8eb"/><stop offset="1" stop-color="#f6ddc2"/></linearGradient>
+    <pattern id="speckles" width="54" height="54" patternUnits="userSpaceOnUse"><circle cx="9" cy="13" r="1.2" fill="#201a3a" opacity=".13"/><circle cx="38" cy="24" r=".8" fill="#201a3a" opacity=".13"/><path d="m21 42 4 2" stroke="#201a3a" stroke-width="1" opacity=".1"/></pattern>
+    <pattern id="checks" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 0h17v17H0zM17 17h17v17H17z" fill="#fff4e7" fill-opacity=".18"/></pattern>
+    <filter id="hard-shadow" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="8" dy="8" stdDeviation="0" flood-color="#201a3a" flood-opacity=".5"/></filter>
+  </defs>
+
+  <rect width="1600" height="600" rx="24" fill="url(#orange)"/>
+  <rect width="1600" height="600" rx="24" fill="url(#speckles)"/>
+  <path d="M0 0h282v118H0z" fill="#f05b43" opacity=".96"/><path d="M0 0h282v118H0z" fill="url(#checks)"/>
+  <path d="M1416 0h184v174h-104a80 80 0 0 1-80-80Z" fill="#7564d9" opacity=".94"/>
+  <path d="M1433 486h167v114h-246a79 79 0 0 1 79-114Z" fill="#f05b43" opacity=".96"/>
+  <path d="M70 522c25-40 76-51 115-26l83 52v52H0v-24Z" fill="#d6aec2" opacity=".9"/>
+
+  <!-- Little desktop sparkles borrowed from the reference's playful visual language. -->
+  <g fill="#fff4e7" stroke="#201a3a" stroke-width="4" stroke-linejoin="round">
+    <path d="m82 82 7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/><path d="m985 56 6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="m1514 243 6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="m942 538 5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+  </g>
+  <g fill="none" stroke="#201a3a" stroke-width="4"><circle cx="130" cy="174" r="9"/><circle cx="1514" cy="100" r="9"/><circle cx="1384" cy="536" r="8"/></g>
+
+  <!-- Main retro window -->
+  <g filter="url(#hard-shadow)">
+    <rect x="108" y="78" width="835" height="438" fill="url(#paper)" stroke="#201a3a" stroke-width="5"/>
+    <rect x="108" y="78" width="835" height="58" fill="#d6aec2" stroke="#201a3a" stroke-width="5"/>
+    <g transform="translate(132 96)" fill="#f05b43" stroke="#201a3a" stroke-width="3"><circle cx="12" cy="12" r="12"/><path d="m7 7 10 10M17 7 7 17"/><circle cx="48" cy="12" r="12" fill="#ffcb72"/><path d="M42 12h12"/><circle cx="84" cy="12" r="12" fill="#fff4e7"/><path d="M79 7h10v10H79z"/></g>
+    <text x="262" y="117" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#201a3a" letter-spacing="2">ABOUT_ME.EXE</text>
+  </g>
+  <g font-family="Arial, 'Segoe UI', sans-serif" fill="#201a3a">
+    <text x="158" y="228" font-size="66" font-weight="800" letter-spacing="-2">Hi, I’m Shubhajeet</text>
+    <rect x="158" y="259" width="95" height="7" fill="#f05b43"/><rect x="263" y="259" width="58" height="7" fill="#7564d9"/><rect x="331" y="259" width="108" height="7" fill="#ffb75c"/>
+    <text x="158" y="329" font-size="35" font-weight="800">an <tspan fill="#f05b43">Open-Source</tspan>,</text>
+    <text x="158" y="380" font-size="35" font-weight="800"><tspan fill="#7564d9">Web-developer</tspan>,</text>
+    <text x="158" y="431" font-size="35" font-weight="800"><tspan fill="#d14b3c">Python developer</tspan>,</text>
+    <text x="497" y="431" font-size="35" font-weight="800">and a <tspan fill="#7564d9">Gamer</tspan></text>
+  </g>
+
+  <!-- Unframed retro graphics keep the right side lively without a portrait. -->
+  <g fill="none" stroke="#201a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1172 164c-56 37-82 109-61 174 22 67 87 113 158 105 70-8 125-67 129-138" stroke="#fff4e7" stroke-width="38"/>
+    <path d="M1172 164c-56 37-82 109-61 174 22 67 87 113 158 105 70-8 125-67 129-138"/>
+    <path d="m1211 184 112 57-58 131-118-43z" fill="#d6aec2" transform="rotate(-16 1265 278)"/>
+    <path d="m1242 204 59 31-31 72-61-24z" fill="#f05b43"/>
+    <path d="m1208 333 55-26 42 63-67 29z" fill="#7564d9"/>
+    <path d="m1324 256 43 13-12 51-45-14z" fill="#ffcb72"/>
+    <path d="m1126 424 30-15 15 29-30 15zM1395 153l25-12 12 25-25 12z" fill="#fff4e7"/>
+    <path d="m1062 244 10 24 24 10-24 10-10 24-10-24-24-10 24-10z" fill="#fff4e7"/>
+    <path d="m1450 388 9 20 20 9-20 9-9 20-9-20-20-9 20-9z" fill="#fff4e7"/>
+  </g>
+  <text x="1266" y="470" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#201a3a" letter-spacing="3">BUILD / LEARN / PLAY</text>
+
+  <g font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#201a3a"><rect x="108" y="538" width="188" height="34" rx="17" fill="#fff4e7" stroke="#201a3a" stroke-width="3"/><text x="202" y="560" text-anchor="middle">OPEN SOURCE</text><rect x="310" y="538" width="176" height="34" rx="17" fill="#d6aec2" stroke="#201a3a" stroke-width="3"/><text x="398" y="560" text-anchor="middle">BUILD + PLAY</text></g>
+</svg>
