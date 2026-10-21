@@ -7,10 +7,9 @@ I’m [Shubhajeet Pradhan](https://shubhajeetpradhan.tech/), a software engineer
 Graduatd from [ABV-Indian Institute of Information Technology and Management, Gwalior](https://www.iiitm.ac.in/), and secured **AIR 269** in [GATE CSE 2024](https://gate.iitk.ac.in/). My interests span Python engineering, product-minded UI/UX, and cloud infrastructure. I care about clean systems, intuitive developer experiences, and continuous learning. Feel free to connect through the links below.
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat&color=FF3864)](https://www.linkedin.com/in/shubhajeet-pradhan-b7747a156/)
-[![Website](https://img.shields.io/badge/Shubhajeet%20Pradhan-green?style=flat&colorA=FF3864&colorB=FF3864&logo=google%20chrome&logoColor=white)](https://shubhajeetpradhan.netlify.app/)
+[![Website](https://img.shields.io/badge/Shubhajeet%20Pradhan-green?style=flat&colorA=FF3864&colorB=FF3864&logo=google%20chrome&logoColor=white)](https://shubhajeetpradhan.tech/)
 [![GitHub followers](https://img.shields.io/github/followers/shubhajeet1207?style=flat&colorA=FF3864&colorB=FF3864&label=Follow)](https://github.com/shubhajeet1207)
 [![GitHub stars](https://img.shields.io/github/stars/shubhajeet1207?style=flat&colorA=FF3864&colorB=FF3864)](https://github.com/shubhajeet1207)
-[![Views](https://komarev.com/ghpvc/?username=shubhajeet1207&color=FF3864)]([https://www.kassq.dev/](https://shubhajeetpradhan.netlify.app))
 
 ## Articles
 
