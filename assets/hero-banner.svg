@@ -1,0 +1,135 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Shubhajeet Pradhan: software engineer building dependable, thoughtful software</title>
+  <desc id="desc">Software engineer at Mindtickle working on Python engineering, product-minded UI/UX and cloud infrastructure; GATE CSE 2024 AIR 269. Counted from the GitHub API on 2026-11-28: 53 merged pull requests, 34 of them in 9 other people's repositories, 585 commits, 35 original repositories with 105 stars, and 2,065 accepted line changes upstream.</desc>
+  <defs>
+    <style>
+      .orbit { transform-box: fill-box; transform-origin: center; animation: orbit 22s linear infinite; }
+      .signal { stroke-dasharray: 8 10; animation: signal 2.8s linear infinite; }
+      .signal.reverse { animation-direction: reverse; }
+      .beacon { animation: beacon 3s ease-in-out infinite; }
+      .beacon.delay-1 { animation-delay: .75s; }
+      .beacon.delay-2 { animation-delay: 1.5s; }
+      .beacon.delay-3 { animation-delay: 2.25s; }
+      .core { animation: core 3.2s ease-in-out infinite; }
+      .live-dot { animation: live-dot 3.4s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .hero-kicker, .hero-line, .hero-subtitle, .proof-rail { opacity: .35; animation: hero-reveal .9s cubic-bezier(.16,1,.3,1) forwards; }
+      .hero-line-1 { animation-delay: .12s; }
+      .hero-line-2 { animation-delay: .24s; }
+      .hero-line-3 { animation-delay: .36s; }
+      .hero-subtitle { animation-delay: .52s; }
+      .proof-rail { animation-delay: .68s; }
+      .visual-assembly { opacity: .4; animation: visual-reveal 1.1s .24s cubic-bezier(.16,1,.3,1) forwards; }
+      .scan-beam { opacity: 0; animation: scan-beam 7s cubic-bezier(.76,0,.24,1) infinite; }
+      .ring-wave { transform-box: fill-box; transform-origin: center; animation: ring-wave 4.8s cubic-bezier(.16,1,.3,1) infinite; }
+      .ring-wave.delay { animation-delay: 2.4s; }
+      .packet { animation: packet-run 2.8s cubic-bezier(.4,0,.2,1) infinite; }
+      .packet.delay-1 { animation-delay: .7s; }
+      .packet.delay-2 { animation-delay: 1.4s; }
+      .packet.delay-3 { animation-delay: 2.1s; }
+      .stage { animation: stage-focus 8s cubic-bezier(.16,1,.3,1) infinite; }
+      .stage-2 { animation-delay: 2s; }
+      .stage-3 { animation-delay: 4s; }
+      .stage-4 { animation-delay: 6s; }
+      .prompt-draw { stroke-dasharray: 34; stroke-dashoffset: 34; animation: prompt-draw 4.8s cubic-bezier(.16,1,.3,1) infinite; }
+      .border-trace { stroke-dasharray: 90 2300; animation: border-trace 11s linear infinite; }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @keyframes signal { to { stroke-dashoffset: -36; } }
+      @keyframes beacon { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+      @keyframes core { 0%, 100% { opacity: .82; } 50% { opacity: 1; } }
+      @keyframes live-dot { 0%, 100% { opacity: .72; } 50% { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes hero-reveal { from { opacity: .35; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes visual-reveal { from { opacity: .4; } to { opacity: 1; } }
+      @keyframes scan-beam { 0%, 12% { opacity: 0; transform: translateX(0); } 22%, 74% { opacity: .55; } 88%, 100% { opacity: 0; transform: translateX(430px); } }
+      @keyframes ring-wave { 0% { opacity: .5; transform: scale(.62); } 72%, 100% { opacity: 0; transform: scale(1.45); } }
+      @keyframes packet-run { 0% { opacity: 0; transform: translate(0,0); } 14%, 82% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx),var(--dy)); } }
+      @keyframes stage-focus { 0%, 19%, 100% { opacity: .45; } 5%, 13% { opacity: 1; filter: brightness(1.35); } }
+      @keyframes prompt-draw { 0%, 14% { stroke-dashoffset: 34; opacity: .35; } 32%, 82% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: .45; } }
+      @keyframes border-trace { to { stroke-dashoffset: -2390; } }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit, .signal, .beacon, .core, .live-dot, .cursor, .hero-kicker, .hero-line, .hero-subtitle, .proof-rail, .stage, .prompt-draw, .border-trace { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; filter: none; }
+        .visual-assembly { animation: none; opacity: 1; }
+        .scan-beam, .ring-wave, .packet { display: none; }
+      }
+    </style>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0A1A"/>
+      <stop offset="0.55" stop-color="#110B1F"/>
+      <stop offset="1" stop-color="#1F0B22"/>
+    </linearGradient>
+    <linearGradient id="hero-accent" x1="735" y1="80" x2="1100" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9F43"/>
+      <stop offset="0.5" stop-color="#FF3864"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="hero-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 210) rotate(90) scale(188)">
+      <stop stop-color="#FF3864" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#FF3864" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hero-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#A8A2C0" stroke-opacity="0.07"/>
+    </pattern>
+    <filter id="hero-soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="hero-visual-clip"><rect x="686" y="34" width="472" height="344" rx="24"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#hero-bg)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="27" stroke="#F8FAFC" stroke-opacity="0.08" stroke-width="2"/>
+  <rect class="border-trace" x="2" y="2" width="1196" height="416" rx="26" stroke="url(#hero-accent)" stroke-opacity=".5" stroke-width="2"/>
+  <rect width="1200" height="420" rx="28" fill="url(#hero-grid)"/>
+  <circle cx="940" cy="210" r="188" fill="url(#hero-glow)"/>
+  <g clip-path="url(#hero-visual-clip)"><rect class="scan-beam" x="690" y="46" width="1.5" height="320" fill="#FFB3C3"/><rect class="scan-beam" x="691.5" y="46" width="34" height="320" fill="#FF3864" fill-opacity=".04"/></g>
+
+  <!-- left: who, what, and the counted evidence -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+    <text class="hero-kicker" x="72" y="64" fill="#FF8FA6" font-size="13" font-weight="700" letter-spacing="3">SHUBHAJEET PRADHAN / SOFTWARE ENGINEER @ MINDTICKLE</text>
+    <text class="hero-line hero-line-1" x="72" y="138" fill="#F8FAFC" font-family="Avenir Next,Segoe UI,sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6">I build dependable,</text>
+    <text class="hero-line hero-line-2" x="72" y="195" fill="#F8FAFC" font-family="Avenir Next,Segoe UI,sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6">thoughtful software</text>
+    <text class="hero-line hero-line-3" x="72" y="252" fill="#FF4D73" font-family="Avenir Next,Segoe UI,sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6">for real problems.</text>
+    <text class="hero-subtitle" x="72" y="304" fill="#B4AEC8" font-family="Avenir Next,Segoe UI,sans-serif" font-size="18">Python · product-minded UI/UX · cloud · GATE CSE AIR 269</text>
+    <g class="proof-rail">
+      <line x1="72" y1="333" x2="664" y2="333" stroke="#2E2740"/>
+      <circle class="live-dot" cx="78" cy="358" r="5" fill="#FF3864"/>
+      <text x="94" y="362" fill="#9C95B3" font-size="10.5" letter-spacing=".8">ON GITHUB · 53 MERGED PRS · 34 UPSTREAM IN 9 REPOS · 585 COMMITS</text>
+      <text x="94" y="384" fill="#9C95B3" font-size="10.5" letter-spacing=".8">35 ORIGINAL REPOS · 105 STARS · 2,065 LINE CHANGES ACCEPTED UPSTREAM</text>
+      <text x="664" y="405" fill="#7A7392" font-size="9.5" letter-spacing="1" text-anchor="end">COUNTED FROM THE GITHUB API · 2026-11-28 UTC</text>
+    </g>
+  </g>
+
+  <!-- right: four stages flowing into a terminal prompt -->
+  <g class="visual-assembly" transform="translate(940 210)">
+    <circle r="137" stroke="#FF7A8F" stroke-opacity="0.12"/>
+    <circle class="ring-wave" r="76" stroke="#FF3864" stroke-opacity=".42"/>
+    <circle class="ring-wave delay" r="76" stroke="#8B5CF6" stroke-opacity=".34"/>
+    <circle class="orbit" r="102" stroke="#FF3864" stroke-opacity="0.4" stroke-dasharray="5 9"/>
+    <circle r="66" stroke="url(#hero-accent)" stroke-width="2" stroke-opacity="0.6"/>
+    <circle class="core" r="30" fill="#1A0D1E" stroke="#FF3864" stroke-width="2" filter="url(#hero-soft-glow)"/>
+    <path class="prompt-draw" d="M-15 -10L-4 0L-15 10" stroke="#FFE4EA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect class="cursor" x="1" y="7" width="15" height="4.5" rx="2" fill="#FF8FA6"/>
+
+    <path class="signal" d="M-174 -62H-120L-87 -34" stroke="#FF3864" stroke-width="2"/>
+    <circle class="beacon" cx="-174" cy="-62" r="5" fill="#FF3864"/>
+    <circle class="packet" style="--dx:87px;--dy:28px" cx="-174" cy="-62" r="4" fill="#FFC2CF"/>
+    <path class="signal reverse" d="M-172 85H-118L-86 48" stroke="#FF9F43" stroke-width="2"/>
+    <circle class="beacon delay-1" cx="-172" cy="85" r="5" fill="#FF9F43"/>
+    <circle class="packet delay-1" style="--dx:86px;--dy:-37px" cx="-172" cy="85" r="4" fill="#FFD9B0"/>
+    <path class="signal" d="M169 -84H123L90 -48" stroke="#8B5CF6" stroke-width="2"/>
+    <circle class="beacon delay-2" cx="169" cy="-84" r="5" fill="#8B5CF6"/>
+    <circle class="packet delay-2" style="--dx:-79px;--dy:36px" cx="169" cy="-84" r="4" fill="#DDD6FE"/>
+    <path class="signal reverse" d="M169 70H122L91 43" stroke="#2DE2A6" stroke-width="2"/>
+    <circle class="beacon delay-3" cx="169" cy="70" r="5" fill="#2DE2A6"/>
+    <circle class="packet delay-3" style="--dx:-78px;--dy:-27px" cx="169" cy="70" r="4" fill="#B5F7DF"/>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.3">
+    <!-- each stage sits on a solid backing, so the dimmed chip never shows the packets behind it -->
+    <g transform="translate(714 128)"><rect width="104" height="28" rx="14" fill="#110B1F"/><g class="stage stage-1"><rect width="104" height="28" rx="14" fill="#2A0F1C" stroke="#FF3864" stroke-opacity="0.45"/><text x="52" y="18" text-anchor="middle" fill="#FF8FA6">DESIGNED</text></g></g>
+    <g transform="translate(726 281)"><rect width="84" height="28" rx="14" fill="#110B1F"/><g class="stage stage-2"><rect width="84" height="28" rx="14" fill="#2A1A0C" stroke="#FF9F43" stroke-opacity="0.45"/><text x="42" y="18" text-anchor="middle" fill="#FFC48A">BUILT</text></g></g>
+    <g transform="translate(1063 112)"><rect width="92" height="28" rx="14" fill="#150B20"/><g class="stage stage-3"><rect width="92" height="28" rx="14" fill="#17102A" stroke="#8B5CF6" stroke-opacity="0.45"/><text x="46" y="18" text-anchor="middle" fill="#C4B5FD">TESTED</text></g></g>
+    <g transform="translate(1060 266)"><rect width="98" height="28" rx="14" fill="#170B21"/><g class="stage stage-4"><rect width="98" height="28" rx="14" fill="#0B2420" stroke="#2DE2A6" stroke-opacity="0.45"/><text x="49" y="18" text-anchor="middle" fill="#8CF5CF">SHIPPED</text></g></g>
+  </g>
+</svg>
