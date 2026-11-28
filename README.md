@@ -1,38 +1,52 @@
 <p align="center">
-    <img align="center" alt="Shubhajeet Pradhan: software engineer building dependable, thoughtful software" src="assets/hero-banner.svg" />
+  <img alt="Shubhajeet Pradhan: software engineer building dependable, thoughtful software" src="assets/hero-banner.svg" />
 </p>
-    
-I’m [Shubhajeet Pradhan](https://shubhajeetpradhan.tech/), a software engineer and open-source enthusiast from [India](https://en.wikipedia.org/wiki/India). I work as an Software Engineer at [Mindtickle](https://www.mindtickle.com/), where I enjoy building dependable, thoughtful software that solves real problems.
 
-Graduatd from [ABV-Indian Institute of Information Technology and Management, Gwalior](https://www.iiitm.ac.in/), and secured **AIR 269** in [GATE CSE 2024](https://gate.iitk.ac.in/). My interests span Python engineering, product-minded UI/UX, and cloud infrastructure. I care about clean systems, intuitive developer experiences, and continuous learning. Feel free to connect through the links below.
+<p align="center">
+  <a href="https://shubhajeetpradhan.tech/"><img alt="Website" src="https://img.shields.io/badge/Website-shubhajeetpradhan.tech-FF3864?style=flat&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shubhajeet-pradhan-b7747a156/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Shubhajeet%20Pradhan-FF3864?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/Shubhajeet12"><img alt="X" src="https://img.shields.io/badge/X-%40Shubhajeet12-FF3864?style=flat&logo=x&logoColor=white"></a>
+  <a href="https://medium.com/@spymonk"><img alt="Medium" src="https://img.shields.io/badge/Medium-%40spymonk-FF3864?style=flat&logo=medium&logoColor=white"></a>
+</p>
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&style=flat&color=FF3864)](https://www.linkedin.com/in/shubhajeet-pradhan-b7747a156/)
-[![Website](https://img.shields.io/badge/Shubhajeet%20Pradhan-green?style=flat&colorA=FF3864&colorB=FF3864&logo=google%20chrome&logoColor=white)](https://shubhajeetpradhan.tech/)
-[![GitHub followers](https://img.shields.io/github/followers/shubhajeet1207?style=flat&colorA=FF3864&colorB=FF3864&label=Follow)](https://github.com/shubhajeet1207)
-[![GitHub stars](https://img.shields.io/github/stars/shubhajeet1207?style=flat&colorA=FF3864&colorB=FF3864)](https://github.com/shubhajeet1207)
+I'm a software engineer at [Mindtickle](https://www.mindtickle.com/), where I build dependable, thoughtful software that solves real problems. My work spans Python engineering, product-minded UI/UX, and cloud infrastructure, and I care about clean systems and developer experiences that stay simple as they grow.
 
-## Articles
+I graduated from [ABV-IIITM Gwalior](https://www.iiitm.ac.in/) and ranked **AIR 269 in GATE CSE 2024**.
 
-<img align="right" alt="Coding" width="200" src="https://media1.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif?cid=ecf05e47p7mj9h7j8gvv6ebjef2ywd7dlyf4nfepr2fczll7&rid=giphy.gif&ct=g"> 
+## Currently building
+
+| Project | What it is | Stack |
+|---|---|---|
+| [redact](https://github.com/shubhajeet1207/redact) | Local-first redaction for logs, stack traces and debugging text. It removes likely secrets and personal identifiers before you share them, and keeps the context that makes them useful. | Rust |
+| [spyMonk-query-platform](https://github.com/shubhajeet1207/spyMonk-query-platform) | A Spanner-inspired distributed SQL engine and a Snowflake-inspired analytical warehouse, built from first principles, with an AI SQL assistant and full observability. [Live demo](https://spymonk-query-platform.onrender.com/) | Python, SQL |
+| [manageMe](https://github.com/shubhajeet1207/manageMe) | A career and productivity workspace for job applications, resumes, documents, projects and tasks, all in one place. [Live](https://manageme-xi.vercel.app) | TypeScript |
+
+## Earlier work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [spyMonk-DB](https://github.com/shubhajeet1207/spyMonk-DB) | A document database written entirely in Python, with operations modelled on SQL statements. | Python |
+| [CPU-Scheduling](https://github.com/shubhajeet1207/CPU-Scheduling-ITIT-2206) | FCFS, SJF, SRTF, priority and round-robin schedulers with a desktop GUI that reports average turnaround and waiting times. | Python, PyQt5, Tkinter |
+| [Pathfinding visualizer](https://github.com/shubhajeet1207/pathfinding_algorithm_visualizer) | Four pathfinding algorithms animated on a 2D grid with user-placed start, end and obstacle nodes. | Python, Pygame |
+| [Rubix_solver](https://github.com/shubhajeet1207/Rubix_solver) | A Rubik's cube solver with a GUI. | Python |
+
+## Open source
+
+[34 pull requests merged into 9 other people's repositories](https://github.com/search?q=author%3Ashubhajeet1207+is%3Apr+is%3Amerged+-user%3Ashubhajeet1207&type=pullrequests), with 2,065 lines accepted, mostly in [OpenCode IIITA](https://github.com/opencodeiiita) projects and [movie-booking-system](https://github.com/varunKT001/movie-booking-system). I also maintained [Hackfest-22](https://github.com/shubhajeet1207/Hackfest-22), a contribution repository for Hacktoberfest 2022.
+
+## Tech stack
+
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, Rust, Go, SQL |
+| **Frameworks and tools** | Django, PyQt5, Tkinter, Pygame, Jupyter |
+| **Deployment** | Vercel, Render, Heroku, Netlify |
+
+## Writing
 
 <!-- BLOG-POST-LIST:START -->
 - [5 Things You Need to Know When Designing for Users with Disabilities](https://medium.com/@spymonk/5-things-you-need-to-know-when-designing-for-users-with-disabilities-b667d7dcdfe3)
 - [Get Handy with Django](https://medium.com/tech-iiitg/get-handy-with-django-9e6a7e3e3a71)
 - [Django Troubleshooting: Part I](https://medium.com/@spymonk/django-troubleshooting-part-i-4d0a2c366270)
-- [Integrating Cloudinary-Storage with Django 🔗🔥](https://dev.to/spymonk/integrating-cloudinary-storage-with-django-4ipb)
+- [Integrating Cloudinary-Storage with Django](https://dev.to/spymonk/integrating-cloudinary-storage-with-django-4ipb)
 <!-- BLOG-POST-LIST:END -->
-    
-<hr>
-
-<div align="center">
-
-<details><summary>More statistics</summary>
-
-![Github statistics](https://github-readme-stats.vercel.app/api?username=shubhajeet1207&show_icons=true)
-
-![Used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubhajeet1207&layout=compact)
-
-</details>
-
-<img align="center" alt="Coding" width="1000" src="https://github.com/saadeghi/saadeghi/blob/master/dino.gif?raw=true">
-</div>
