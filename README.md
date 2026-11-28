@@ -1,5 +1,5 @@
 <p align="center">
-    <img align="center" alt="Shubhajeet Pradhan — Open-Source, Web, and Python developer and gamer" src="assets/profile-banner.svg" />
+    <img align="center" alt="Shubhajeet Pradhan: software engineer building dependable, thoughtful software" src="assets/hero-banner.svg" />
 </p>
     
 I’m [Shubhajeet Pradhan](https://shubhajeetpradhan.tech/), a software engineer and open-source enthusiast from [India](https://en.wikipedia.org/wiki/India). I work as an Software Engineer at [Mindtickle](https://www.mindtickle.com/), where I enjoy building dependable, thoughtful software that solves real problems.
