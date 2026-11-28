@@ -30,10 +30,6 @@ I graduated from [ABV-IIITM Gwalior](https://www.iiitm.ac.in/) and ranked **AIR 
 | [Pathfinding visualizer](https://github.com/shubhajeet1207/pathfinding_algorithm_visualizer) | Four pathfinding algorithms animated on a 2D grid with user-placed start, end and obstacle nodes. | Python, Pygame |
 | [Rubix_solver](https://github.com/shubhajeet1207/Rubix_solver) | A Rubik's cube solver with a GUI. | Python |
 
-## Open source
-
-[34 pull requests merged into 9 other people's repositories](https://github.com/search?q=author%3Ashubhajeet1207+is%3Apr+is%3Amerged+-user%3Ashubhajeet1207&type=pullrequests), with 2,065 lines accepted, mostly in [OpenCode IIITA](https://github.com/opencodeiiita) projects and [movie-booking-system](https://github.com/varunKT001/movie-booking-system). I also maintained [Hackfest-22](https://github.com/shubhajeet1207/Hackfest-22), a contribution repository for Hacktoberfest 2022.
-
 ## Tech stack
 
 | Area | Technologies |
